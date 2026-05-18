@@ -1,0 +1,15 @@
+{
+  "name": "pixel-hall-game",
+  "version": "1.0.0",
+  "description": "像素风格虚拟大厅游戏 - 完整项目",
+  "scripts": {
+    "install:all": "cd game-server && npm install && cd ../game-client && npm install",
+    "dev:server": "cd game-server && npm run dev",
+    "dev:client": "cd game-client && npm run dev",
+    "build:client": "cd game-client && npm run build",
+    "start:server": "cd game-server && npm start"
+  },
+  "keywords": ["game", "pixel", "multiplayer", "phaser", "socket.io"],
+  "author": "Pixel Hall Team",
+  "license": "MIT"
+}
